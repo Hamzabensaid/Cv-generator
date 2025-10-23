@@ -1,0 +1,38 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Environment / secret files
+.env
+.env.local
+.env.*.local
+
+# Streamlit caches
+.streamlit/
+
+# Node / frontend dependencies (if you use npm/Angular)
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+
+# IDE / editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
